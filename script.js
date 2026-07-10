@@ -77,7 +77,7 @@ btnHold.addEventListener('click', function () {
       totalScore[activePlayer];
 
     // Check if Player wins
-    if (totalScore[activePlayer] >= 100) {
+    if (totalScore[activePlayer] >= 70) {
       //Finish The Game
       playing = false;
       diceEl.classList.add('hidden');
